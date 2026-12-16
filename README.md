@@ -2,7 +2,7 @@
 
 解决"今天吃啥"的选择困难：收录 **28 道云贵川湘粤家常菜**，每道都按"简单易做、食材好买、味道靠谱"挑选，附分组食材、详细步骤和不翻车要点。
 
-在线使用（GitHub Pages）：https://w517681421.github.io/today-eat/
+在线地址（在仓库 Settings → Pages 开启后生效）：https://w517681421.github.io/today-eat/
 
 ## 功能
 
@@ -25,7 +25,7 @@
 ## 使用方式
 
 - 电脑：双击打开 `index.html` 即可
-- 手机：访问上面的 GitHub Pages 地址，可"添加到主屏幕"当小工具用
+- 手机：在仓库 `Settings → Pages` 里把 Source 设为 `Deploy from a branch`、分支选 `main`、目录选 `/ (root)` 并保存，随后访问 https://w517681421.github.io/today-eat/ ，可"添加到主屏幕"当小工具用
 - 想换菜或加菜：编辑 `recipes.js`，按现有字段照抄一条即可
 
 ### 菜谱数据字段
